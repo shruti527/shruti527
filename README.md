@@ -1,5 +1,5 @@
 <h1 align="left">Hey, I'm Shruti Chedge 👩‍💻</h1>
-<h3 align="left">Full-Stack Developer · React · Node.js · Blockchain · Nagpur, India</h3>
+<h3 align="left">Full-Stack Developer · React · Node.js · Blockchain </h3>
 
 ###
 
